@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "311109757446",
+    "project_id": "parking-spot-finder-15966",
+    "storage_bucket": "parking-spot-finder-15966.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:311109757446:android:038029a6726638498bb187",
+        "android_client_info": {
+          "package_name": "com.example.parking_spot_finder"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDwb6yKf32i283T-r5nian5WJLxco3pBC8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
